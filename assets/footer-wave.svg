@@ -1,15 +1,31 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 76" width="100%" height="76" preserveAspectRatio="none">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 130" width="100%" height="130" preserveAspectRatio="none">
   <defs>
+    <linearGradient id="waveGrad1" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ff69b4"/>
+      <stop offset="50%" stop-color="#ff99cc"/>
+      <stop offset="100%" stop-color="#c4a5ff"/>
+    </linearGradient>
+    <linearGradient id="waveGrad2" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#c4a5ff" stop-opacity="0.48"/>
+      <stop offset="55%" stop-color="#ff8cc6" stop-opacity="0.42"/>
+      <stop offset="100%" stop-color="#282e4e" stop-opacity="0.55"/>
+    </linearGradient>
     <style>
-      .w { animation: sway 11s ease-in-out infinite alternate; }
-      @keyframes sway {
-        0% { transform: translateX(-14px); }
-        100% { transform: translateX(14px); }
+      .w1 { animation: waveDrift 9s ease-in-out infinite alternate; }
+      .w2 { animation: waveDrift 12s ease-in-out infinite alternate-reverse; }
+      @keyframes waveDrift {
+        0% { transform: translateX(-18px); }
+        100% { transform: translateX(18px); }
       }
     </style>
   </defs>
-  <g class="w">
-    <path d="M-30,36 C240,8 480,62 760,28 C980,2 1120,44 1230,26 L1230,84 L-30,84 Z" fill="#d497ab" fill-opacity="0.22"/>
-    <path d="M-30,48 C280,66 560,22 860,52 C1040,68 1160,36 1230,46 L1230,84 L-30,84 Z" fill="#d497ab" fill-opacity="0.75"/>
+  <g class="w2">
+    <path d="M-40,56 C160,12 340,98 580,50 C820,4 1020,88 1240,42 L1240,140 L-40,140 Z" fill="url(#waveGrad2)"/>
   </g>
+  <g class="w1">
+    <path d="M-40,74 C210,118 390,26 640,66 C890,106 1050,36 1240,68 L1240,140 L-40,140 Z" fill="url(#waveGrad1)"/>
+  </g>
+  <text x="600" y="106" text-anchor="middle" font-family="'Segoe UI', system-ui, sans-serif" font-size="14" font-weight="600" fill="#181124" letter-spacing="0.8">
+    thanks for visiting • stay creative &amp; keep building
+  </text>
 </svg>
