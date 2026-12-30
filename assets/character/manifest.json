@@ -1,0 +1,40 @@
+{
+  "version": "1.0.0",
+  "mode": "shader-2.5d",
+  "supportedModes": ["shader-2.5d", "layered-png", "live2d-cubism"],
+  "note": "Runs in real-time WebGL 2.5D shader deformation mode using the high-resolution reference illustration. Drop separated transparent PNG layers into assets/character/<part>/ or a Live2D .model3.json export to upgrade without changing the public JS API.",
+  "baseArtwork": "./assets/character/base/portrait.jpg",
+  "resolution": [1254, 1254],
+  "backgroundColor": "#111113",
+  "landmarks": {
+    "headPivot": { "x": 0.560, "y": 0.295 },
+    "leftEye": { "x": 0.528, "y": 0.273, "rx": 0.040, "ry": 0.024 },
+    "rightEye": { "x": 0.642, "y": 0.258, "rx": 0.032, "ry": 0.022 },
+    "leftPupil": { "x": 0.545, "y": 0.276 },
+    "rightPupil": { "x": 0.652, "y": 0.261 },
+    "leftBrow": { "x": 0.534, "y": 0.228 },
+    "rightBrow": { "x": 0.635, "y": 0.214 },
+    "glassesLeft": { "x": 0.536, "y": 0.295, "rx": 0.056, "ry": 0.048 },
+    "glassesRight": { "x": 0.654, "y": 0.278, "rx": 0.050, "ry": 0.044 },
+    "glassesBridge": { "x": 0.602, "y": 0.278 },
+    "nose": { "x": 0.614, "y": 0.328 },
+    "mouth": { "x": 0.612, "y": 0.378, "rx": 0.046, "ry": 0.020 },
+    "leftCheek": { "x": 0.520, "y": 0.352 },
+    "rightCheek": { "x": 0.654, "y": 0.332 },
+    "headphoneCup": { "x": 0.328, "y": 0.332, "rx": 0.068, "ry": 0.088 },
+    "hand": { "x": 0.678, "y": 0.388 },
+    "necklace": { "x": 0.512, "y": 0.672 },
+    "laptop": { "x": 0.888, "y": 0.355, "rx": 0.100, "ry": 0.075 },
+    "hairLeft": { "x": 0.260, "y": 0.560 },
+    "hairRight": { "x": 0.795, "y": 0.540 },
+    "torsoPivot": { "x": 0.480, "y": 0.720 }
+  },
+  "layerSlots": {
+    "face": "assets/character/face/",
+    "eyes": "assets/character/eyes/",
+    "hair": "assets/character/hair/",
+    "arms": "assets/character/arms/",
+    "clothing": "assets/character/clothing/",
+    "accessories": "assets/character/accessories/"
+  }
+}
