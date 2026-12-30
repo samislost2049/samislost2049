@@ -1,6 +1,6 @@
 <p align="center">
-  <a href="https://samislost2049.github.io/samislost2049/">
-    <img src="./assets/character/base/portrait.jpg" alt="Sampurna Prusty" width="260" />
+  <a href="https://samislost2049.github.io/samislost2049/" target="_blank">
+    <img src="./assets/character/base/portrait.jpg" alt="Sampurna Prusty — move cursor to interact" width="260" />
   </a>
 </p>
 
@@ -12,7 +12,7 @@
 </p>
 
 <p align="center">
-  <sub>GitHub blocks JavaScript inside READMEs, so the live mouse-reactive WebGL 2.5D character runs on <a href="https://samislost2049.github.io/samislost2049/">GitHub Pages</a>.</sub>
+  <sub>GitHub strips JavaScript from READMEs. The character moves fully on the <a href="https://samislost2049.github.io/samislost2049/">GitHub Pages</a> site.</sub>
 </p>
 
 <br />
@@ -31,8 +31,6 @@
 
 <br />
 
-<h3 align="center">Public repositories</h3>
-
 <p align="center">
   <a href="https://github.com/samislost2049/portfolio-galaxy"><strong>portfolio-galaxy</strong></a>
   &nbsp;&middot;&nbsp;
@@ -45,20 +43,49 @@
 
 <br />
 
-<h3 align="center">Activity</h3>
+<h3 align="center">Character interaction options</h3>
 
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/samislost2049/samislost2049/output/github-contribution-grid-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/samislost2049/samislost2049/output/github-contribution-grid-snake.svg" />
-    <img src="https://raw.githubusercontent.com/samislost2049/samislost2049/output/github-contribution-grid-snake-dark.svg" alt="Contribution snake" width="90%" />
-  </picture>
+  Choose how you'd like to experience the interactive anime developer character:
 </p>
 
 <br />
 
 <p align="center">
-  <a href="https://github.com/samislost2049">GitHub</a>
-  &nbsp;&middot;&nbsp;
-  <a href="mailto:Sampurna.11986@stu.upes.ac.in">Email</a>
+  <!-- Option 1: Live GitHub Pages (full mouse-reactive WebGL) -->
+  <a href="https://samislost2049.github.io/samislost2049/" target="_blank">
+    <button style="background: rgba(217,151,174,0.3); border: 1px solid #d997ae; color: #f2ebe2; padding: 10px 20px; border-radius: 8px; cursor: pointer; font-family: inherit;">
+      🌐 Live GitHub Pages — full interactive character (mouse tracking, expressions, gestures)
+    </button>
+  </a>
+</p>
+
+<p align="center">
+  <!-- Option 2: Local preview via Python server -->
+  <details open style="padding: 12px; background: rgba(18,17,23,0.6); border-radius: 10px; border: 1px solid rgba(217,151,174,0.3);">
+    <summary style="cursor: pointer; font-size: 0.9rem; color: #d997ae;">
+      💻 Local Python preview (run `python -m http.server 8780` in the repo folder)
+    </summary>
+    <p style="font-size: 0.82rem; color: #c9c1ba;">
+      Move your cursor anywhere on the page for full mouse-reactive interaction. Click the <code>dev</code> pill bottom-right to toggle expressions/sliders.
+    </p>
+  </details>
+</p>
+
+<p align="center">
+  <!-- Option 3: Static image banner only -->
+  <p style="margin: 8px 0;">
+    <img src="./assets/character/base/portrait.jpg" alt="Sampurna Prusty — static preview" width="260" style="border-radius: 12px; background: #111113; padding: 8px;" />
+  </p>
+  <p style="font-size: 0.78rem; color: #989099; margin-top: 4px;">
+    Static image only — no JavaScript, works inside any README.
+  </p>
+</p>
+
+<br />
+
+<p align="center">
+  <a href="https://github.com/samislost2049/samislost2049" target="_blank" style="color: #d997ae; text-decoration: none;">
+    📂 View full repository on GitHub
+  </a>
 </p>
