@@ -1,64 +1,40 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 280" width="100%" height="280" role="img" aria-label="Hey there, I'm Sampurna">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 220" width="100%" height="220" role="img" aria-label="Sampurna Prusty">
   <defs>
-    <radialGradient id="lightGlow1" cx="18%" cy="25%" r="55%">
-      <stop offset="0%" stop-color="#ffc2e0" stop-opacity="0.55"/>
-      <stop offset="100%" stop-color="#fdf6f2" stop-opacity="0"/>
-    </radialGradient>
-    <radialGradient id="lightGlow2" cx="84%" cy="72%" r="52%">
-      <stop offset="0%" stop-color="#d8c8ff" stop-opacity="0.55"/>
-      <stop offset="100%" stop-color="#fdf6f2" stop-opacity="0"/>
-    </radialGradient>
-    <linearGradient id="lightTitle" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#222038"/>
-      <stop offset="50%" stop-color="#c23d86"/>
-      <stop offset="100%" stop-color="#5d42a6"/>
-    </linearGradient>
-    <linearGradient id="lightLine" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#ff69b4" stop-opacity="0"/>
-      <stop offset="50%" stop-color="#ff69b4" stop-opacity="0.85"/>
-      <stop offset="100%" stop-color="#8b6be0" stop-opacity="0"/>
-    </linearGradient>
     <style>
-      .tw1 { animation: tw 3.5s ease-in-out infinite; transform-box: fill-box; transform-origin: center; }
-      .tw2 { animation: tw 4.3s ease-in-out 1s infinite; transform-box: fill-box; transform-origin: center; }
-      .fl1 { animation: fl 5.2s ease-in-out infinite; }
-      .fl2 { animation: fl 6.1s ease-in-out 0.9s infinite; }
-      @keyframes tw { 0%,100% { opacity: 0.4; transform: scale(0.85);} 50% { opacity: 1; transform: scale(1.16);} }
-      @keyframes fl { 0%,100% { transform: translateY(0px);} 50% { transform: translateY(-8px);} }
+      .drift { animation: drift 9s ease-in-out infinite; }
+      @keyframes drift {
+        0%, 100% { transform: translateY(0px); }
+        50% { transform: translateY(-4px); }
+      }
+      .twinkle { animation: tw 4.8s ease-in-out infinite; transform-box: fill-box; transform-origin: center; }
+      @keyframes tw {
+        0%, 100% { opacity: 0.4; }
+        50% { opacity: 0.9; }
+      }
     </style>
   </defs>
 
-  <rect width="1200" height="280" rx="22" fill="#fdf6f2"/>
-  <rect width="1200" height="280" rx="22" fill="url(#lightGlow1)"/>
-  <rect width="1200" height="280" rx="22" fill="url(#lightGlow2)"/>
-  <rect x="1" y="1" width="1198" height="278" rx="21" fill="none" stroke="#e8bfd6" stroke-width="1.5"/>
+  <rect width="1200" height="220" rx="14" fill="#f7f3ee"/>
+  <rect x="0.75" y="0.75" width="1198.5" height="218.5" rx="13.25" fill="none" stroke="#1e1b18" stroke-opacity="0.1"/>
 
-  <g class="fl1" stroke="#3c3154" stroke-opacity="0.58" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" fill="none">
-    <path d="M126 116 L104 138 L126 160"/>
-    <path d="M150 112 L136 164"/>
-    <path d="M160 116 L182 138 L160 160"/>
+  <g class="drift" stroke="#2c2623" stroke-opacity="0.45" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none">
+    <path d="M96 98 L82 110 L96 122"/>
+    <path d="M112 94 L102 126"/>
+    <path d="M118 98 L132 110 L118 122"/>
   </g>
 
-  <path class="tw1" d="M210 74 Q212 92 228 94 Q212 96 210 114 Q208 96 192 94 Q208 92 210 74 Z" fill="#e066a8"/>
-  <path class="tw2" d="M975 168 Q976.5 179 988 180.5 Q976.5 182 975 193 Q973.5 182 962 180.5 Q973.5 179 975 168 Z" fill="#8f6ee0"/>
-  <path class="tw1" d="M1070 86 Q1072 99 1084 101 Q1072 103 1070 116 Q1068 103 1056 101 Q1068 99 1070 86 Z" fill="#e066a8" opacity="0.75"/>
+  <path class="twinkle" d="M168 72 Q169 81 178 82 Q169 83 168 92 Q167 83 158 82 Q167 81 168 72 Z" fill="#b86b86"/>
+  <path class="twinkle" d="M1042 132 Q1043 140 1051 141 Q1043 142 1042 150 Q1041 142 1033 141 Q1041 140 1042 132 Z" fill="#2c2623" opacity="0.4"/>
 
-  <g class="fl2">
-    <path d="M1006 96 C996 78 972 86 984 108 C992 122 1006 130 1006 130 C1006 130 1022 120 1028 104 C1036 82 1014 76 1006 96 Z" fill="none" stroke="#d94c93" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
-  </g>
+  <path d="M1098 86 C1092 75 1078 80 1086 94 C1091 102 1098 106 1098 106 C1098 106 1106 101 1110 92 C1116 79 1103 75 1098 86 Z" fill="none" stroke="#b86b86" stroke-opacity="0.75" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
 
-  <g transform="translate(600, 74)">
-    <rect x="-112" y="-15" width="224" height="30" rx="15" fill="#ffffff" fill-opacity="0.88" stroke="#f09ec7" stroke-width="1.2"/>
-    <text x="0" y="4.5" text-anchor="middle" font-family="'Segoe UI', 'Inter', system-ui, sans-serif" font-size="12" font-weight="600" letter-spacing="2.2" fill="#4f355c">SAMISLOST2049</text>
-  </g>
-
-  <text x="600" y="152" text-anchor="middle" font-family="'Georgia', 'Playfair Display', serif" font-size="54" font-weight="700" fill="url(#lightTitle)" letter-spacing="-0.5">
-    Hey there, I'm Sampurna
+  <text x="600" y="106" text-anchor="middle" font-family="'Georgia', serif" font-size="48" font-weight="400" fill="#1e1b18" letter-spacing="-0.6">
+    Sampurna Prusty
   </text>
 
-  <line x1="360" y1="180" x2="840" y2="180" stroke="url(#lightLine)" stroke-width="2" stroke-linecap="round"/>
+  <line x1="556" y1="128" x2="644" y2="128" stroke="#b86b86" stroke-opacity="0.7" stroke-width="1.2"/>
 
-  <text x="600" y="214" text-anchor="middle" font-family="'Segoe UI', 'Inter', system-ui, sans-serif" font-size="17" font-weight="400" fill="#594d6b" letter-spacing="0.8">
-    designing dreamy interfaces • building full-stack experiences • lo-fi &amp; late night code
+  <text x="600" y="158" text-anchor="middle" font-family="'Consolas', 'Courier New', monospace" font-size="13.5" fill="#6b635d" letter-spacing="1.4">
+    @samislost2049  /  web developer &amp; designer
   </text>
 </svg>
